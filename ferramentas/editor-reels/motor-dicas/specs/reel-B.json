@@ -1,0 +1,165 @@
+{
+ "bpm": 136,
+ "music": {
+  "file": "/tmp/claude-0/s/335895220426/scratchpad/mixkit3/m303.mp3",
+  "drop": 13.98,
+  "pre_db": 4,
+  "hits": [
+   1,
+   4
+  ]
+ },
+ "T": [
+  "zoomflash",
+  "whipR",
+  "whipU",
+  "spinL",
+  "whipL"
+ ],
+ "segs": [
+  {
+   "id": "gancho",
+   "src": "0170",
+   "a": 1.0,
+   "beats": 8,
+   "sp": 0.9,
+   "ov": "gancho",
+   "dim": 0.4
+  },
+  {
+   "id": "habito1",
+   "src": "0173",
+   "a": 0.0,
+   "beats": 8,
+   "sp": 0.77,
+   "ov": "h1"
+  },
+  {
+   "id": "habito2",
+   "src": "0177",
+   "a": 2.6,
+   "beats": 8,
+   "sp": 0.9,
+   "ov": "h2",
+   "zoom": [
+    0.58,
+    0.56,
+    1.18
+   ]
+  },
+  {
+   "id": "habito3",
+   "src": "0176",
+   "a": 0.0,
+   "beats": 8,
+   "sp": 0.62,
+   "ov": "h3"
+  },
+  {
+   "id": "fecho",
+   "src": "6691",
+   "a": 3.0,
+   "beats": 8,
+   "sp": 0.5,
+   "ov": "fecho",
+   "dim": 0.42
+  },
+  {
+   "id": "cta",
+   "src": "0168",
+   "a": 2.4,
+   "beats": 8,
+   "sp": 0.5,
+   "ov": "cta"
+  }
+ ],
+ "textos": [
+  {
+   "id": "gancho",
+   "kind": "giant",
+   "cy": 830,
+   "max": 200,
+   "lines": [
+    [
+     "BARBEIRO:",
+     "off"
+    ],
+    [
+     "3 HÁBITOS QUE",
+     "off"
+    ],
+    [
+     "FAZEM O CLIENTE",
+     "red"
+    ],
+    [
+     "VOLTAR TODO MÊS.",
+     "red"
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "kind": "box",
+   "bottom": 1440,
+   "pre": "HÁBITO 1",
+   "lines": [
+    "PERGUNTA COMO ELE",
+    "GOSTA. E ANOTA."
+   ],
+   "sub": "NA PRÓXIMA, ELE NEM PRECISA EXPLICAR"
+  },
+  {
+   "id": "h2",
+   "kind": "box",
+   "bottom": 1440,
+   "pre": "HÁBITO 2",
+   "lines": [
+    "MESMO PADRÃO",
+    "EM TODO CORTE"
+   ],
+   "sub": "ELE VOLTA PELO RESULTADO QUE CONHECE"
+  },
+  {
+   "id": "h3",
+   "kind": "box",
+   "bottom": 1440,
+   "pre": "HÁBITO 3",
+   "lines": [
+    "TERMINA NO",
+    "HORÁRIO"
+   ],
+   "sub": "RESPEITAR O TEMPO DELE TAMBÉM FIDELIZA"
+  },
+  {
+   "id": "fecho",
+   "kind": "giant",
+   "cy": 830,
+   "max": 200,
+   "lines": [
+    [
+     "CLIENTE QUE VOLTA",
+     "off"
+    ],
+    [
+     "É RENDA",
+     "red"
+    ],
+    [
+     "TODO MÊS.",
+     "red"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "kind": "box",
+   "bottom": 1440,
+   "lines": [
+    "QUAL DESSES",
+    "VOCÊ JÁ FAZ?"
+   ],
+   "sub": "COMENTA 1, 2 OU 3 ↓"
+  }
+ ]
+}

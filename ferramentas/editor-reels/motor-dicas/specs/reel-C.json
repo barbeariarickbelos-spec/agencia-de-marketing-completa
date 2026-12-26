@@ -1,0 +1,135 @@
+{
+ "bpm": 120,
+ "music": {
+  "file": "/tmp/claude-0/s/335895220426/scratchpad/mixkit3/m911.mp3",
+  "no_drop_align": true,
+  "start": 2.54,
+  "pre_db": 0,
+  "hits": [
+   4
+  ],
+  "whoosh": 0.09,
+  "fade": 1.2
+ },
+ "T": [
+  "whipL",
+  "zoom",
+  "whipR",
+  "zoomflash"
+ ],
+ "segs": [
+  {
+   "id": "time2026",
+   "src": "6691",
+   "a": 0.3,
+   "beats": 8,
+   "sp": 1.0,
+   "ov": "s1",
+   "dim": 0.4
+  },
+  {
+   "id": "janeiro",
+   "src": "6690",
+   "a": 0.5,
+   "beats": 6,
+   "sp": 1.0,
+   "ov": "s2"
+  },
+  {
+   "id": "dezembro",
+   "src": "0170",
+   "a": 0.2,
+   "beats": 8,
+   "sp": 0.9,
+   "ov": "s3"
+  },
+  {
+   "id": "obrigado",
+   "src": "0174",
+   "a": 1.0,
+   "beats": 8,
+   "sp": 0.82,
+   "ov": "s4"
+  },
+  {
+   "id": "natal",
+   "src": "/home/user/agencia/fotos-henrique/IMG_2424.jpg",
+   "beats": 10,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "ov": "s5",
+   "dim": 0.25,
+   "dimcy": 0.62
+  }
+ ],
+ "textos": [
+  {
+   "id": "s1",
+   "kind": "giant",
+   "cy": 830,
+   "max": 210,
+   "lines": [
+    [
+     "2026 FOI",
+     "off"
+    ],
+    [
+     "O ANO DO",
+     "off"
+    ],
+    [
+     "NOSSO TIME.",
+     "red"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "kind": "box",
+   "bottom": 1440,
+   "pre": "JANEIRO DE 2026",
+   "lines": [
+    "4 BARBEIROS"
+   ]
+  },
+  {
+   "id": "s3",
+   "kind": "box",
+   "bottom": 1440,
+   "pre": "DEZEMBRO DE 2026",
+   "lines": [
+    "6 BARBEIROS",
+    "E 1 ASSISTENTE"
+   ]
+  },
+  {
+   "id": "s4",
+   "kind": "box",
+   "bottom": 1440,
+   "lines": [
+    "OBRIGADO A CADA",
+    "CLIENTE QUE",
+    "CONFIOU NA GENTE"
+   ]
+  },
+  {
+   "id": "s5",
+   "kind": "giant",
+   "cy": 1180,
+   "max": 230,
+   "lines": [
+    [
+     "FELIZ",
+     "red"
+    ],
+    [
+     "NATAL!",
+     "red"
+    ]
+   ],
+   "sub": "HENRIQUE E TIME RICK BELOS"
+  }
+ ]
+}

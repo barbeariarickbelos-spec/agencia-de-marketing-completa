@@ -1,0 +1,168 @@
+{
+ "bpm": 130,
+ "music": {
+  "file": "/tmp/claude-0/s/335895220426/scratchpad/mixkit2/m293.mp3",
+  "drop": 11.1,
+  "pre_db": 4,
+  "hits": [
+   1,
+   4
+  ]
+ },
+ "T": [
+  "zoomflash",
+  "whipL",
+  "whipU",
+  "zoom",
+  "whipR"
+ ],
+ "segs": [
+  {
+   "id": "gancho",
+   "src": "6691",
+   "a": 0.3,
+   "beats": 8,
+   "sp": 1.0,
+   "ov": "gancho",
+   "dim": 0.4
+  },
+  {
+   "id": "dica1",
+   "src": "0174",
+   "a": 1.0,
+   "beats": 8,
+   "sp": 0.82,
+   "ov": "d1"
+  },
+  {
+   "id": "dica2",
+   "src": "0167",
+   "a": 2.8,
+   "beats": 8,
+   "sp": 0.45,
+   "ov": "d2"
+  },
+  {
+   "id": "dica3",
+   "src": "6690",
+   "a": 0.5,
+   "beats": 8,
+   "sp": 0.7,
+   "ov": "d3",
+   "dim": 0.35,
+   "dimcy": 0.5
+  },
+  {
+   "id": "fecho",
+   "src": "0168",
+   "a": 0.3,
+   "beats": 8,
+   "sp": 0.5,
+   "ov": "fecho",
+   "dim": 0.42
+  },
+  {
+   "id": "cta",
+   "src": "6691",
+   "a": 4.0,
+   "beats": 8,
+   "sp": 0.5,
+   "ov": "cta"
+  }
+ ],
+ "textos": [
+  {
+   "id": "gancho",
+   "kind": "giant",
+   "cy": 830,
+   "max": 200,
+   "lines": [
+    [
+     "AGENDA LOTADA",
+     "off"
+    ],
+    [
+     "EM DEZEMBRO.",
+     "off"
+    ],
+    [
+     "E O SEU",
+     "red"
+    ],
+    [
+     "JANEIRO?",
+     "red"
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "kind": "box",
+   "bottom": 1440,
+   "pre": "DICA 1",
+   "lines": [
+    "MARCA O PRÓXIMO",
+    "HORÁRIO"
+   ],
+   "sub": "ANTES DO CLIENTE IR EMBORA"
+  },
+  {
+   "id": "d2",
+   "kind": "box",
+   "bottom": 1440,
+   "pre": "DICA 2",
+   "lines": [
+    "QUEM VEM TODO MÊS,",
+    "CHAMA PRO CLUBE"
+   ],
+   "sub": "PRATICIDADE PRA ELE. CAIXA GARANTIDO PRA VOCÊ."
+  },
+  {
+   "id": "d3",
+   "kind": "bolha",
+   "bottom": 1440,
+   "quem": "MENSAGEM PRO CLIENTE",
+   "msg": "E aí, tudo certo? Bora deixar o visual em dia? Tenho horário essa semana.",
+   "pre": "DICA 3",
+   "lines": [
+    "CHAMA DE VOLTA",
+    "QUEM SUMIU"
+   ],
+   "sub": "MENSAGEM CURTA. SEM COBRAR."
+  },
+  {
+   "id": "fecho",
+   "kind": "giant",
+   "cy": 830,
+   "max": 190,
+   "lines": [
+    [
+     "DEZEMBRO CHEIO",
+     "off"
+    ],
+    [
+     "É BOM.",
+     "off"
+    ],
+    [
+     "JANEIRO CHEIO",
+     "red"
+    ],
+    [
+     "É GESTÃO.",
+     "red"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "kind": "box",
+   "bottom": 1440,
+   "lines": [
+    "SEU JANEIRO",
+    "TÁ GARANTIDO?"
+   ],
+   "sub": "COMENTA SIM OU AINDA NÃO ↓"
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "bpm": 135,
+ "music": {
+  "file": "/tmp/claude-0/s/335895220426/scratchpad/mixkit3/m445.mp3",
+  "drop": 14.21,
+  "pre_db": 4,
+  "hits": [
+   1,
+   4
+  ]
+ },
+ "T": [
+  "zoomflash",
+  "whipR",
+  "whipL",
+  "spinR",
+  "whipU"
+ ],
+ "segs": [
+  {
+   "id": "gancho",
+   "src": "/home/user/agencia/fotos-henrique/IMG_2420.jpg",
+   "beats": 8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "ov": "gancho",
+   "dim": 0.35,
+   "dimcy": 0.62
+  },
+  {
+   "id": "numero1",
+   "src": "0174",
+   "a": 1.0,
+   "beats": 8,
+   "sp": 0.82,
+   "ov": "n1"
+  },
+  {
+   "id": "numero2",
+   "src": "6690",
+   "a": 2.0,
+   "beats": 8,
+   "sp": 1.0,
+   "ov": "n2"
+  },
+  {
+   "id": "numero3",
+   "src": "0173",
+   "a": 0.0,
+   "beats": 8,
+   "sp": 0.77,
+   "ov": "n3"
+  },
+  {
+   "id": "fecho",
+   "src": "/home/user/agencia/fotos-henrique/IMG_2423.jpg",
+   "beats": 8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "ov": "fecho",
+   "dim": 0.3,
+   "dimcy": 0.62
+  },
+  {
+   "id": "cta",
+   "src": "0170",
+   "a": 0.0,
+   "beats": 8,
+   "sp": 0.45,
+   "ov": "cta"
+  }
+ ],
+ "textos": [
+  {
+   "id": "gancho",
+   "kind": "giant",
+   "cy": 1130,
+   "max": 190,
+   "lines": [
+    [
+     "3 NÚMEROS QUE",
+     "off"
+    ],
+    [
+     "EU OLHO TODA",
+     "off"
+    ],
+    [
+     "SEMANA.",
+     "red"
+    ]
+   ]
+  },
+  {
+   "id": "n1",
+   "kind": "box",
+   "bottom": 1440,
+   "pre": "NÚMERO 1",
+   "lines": [
+    "QUANTOS CLIENTES",
+    "VOLTARAM"
+   ],
+   "sub": "É O CLIENTE QUE VOLTA QUE SEGURA O MÊS"
+  },
+  {
+   "id": "n2",
+   "kind": "box",
+   "bottom": 1440,
+   "pre": "NÚMERO 2",
+   "lines": [
+    "QUANTO DA AGENDA",
+    "FICOU OCUPADA"
+   ],
+   "sub": "HORÁRIO VAZIO NÃO VOLTA MAIS"
+  },
+  {
+   "id": "n3",
+   "kind": "box",
+   "bottom": 1440,
+   "pre": "NÚMERO 3",
+   "lines": [
+    "COMO ESTÁ",
+    "O CLUBE"
+   ],
+   "sub": "QUEM ENTROU, QUEM SAIU, QUEM ATRASOU"
+  },
+  {
+   "id": "fecho",
+   "kind": "giant",
+   "cy": 1160,
+   "max": 170,
+   "lines": [
+    [
+     "NÚMERO NA MÃO.",
+     "off"
+    ],
+    [
+     "ZERO ACHISMO.",
+     "red"
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "kind": "box",
+   "bottom": 1440,
+   "lines": [
+    "QUER SABER COMO",
+    "A IA ME AJUDA NISSO?"
+   ],
+   "sub": "COMENTA IA ↓"
+  }
+ ]
+}

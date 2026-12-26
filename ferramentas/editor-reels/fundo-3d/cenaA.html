@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script></head><body>
+<script type="module">
+// Cenário A: estúdio escuro, corredor de colunas de luz vermelha, piso que reflete, névoa.
+import { base, RED, OFF } from './comum.js';
+const { THREE, scene, cam, comp } = base([0.85, 0.7, 0.12]);
+scene.fog = new THREE.FogExp2(0x0D0D0D, 0.045);
+const piso = new THREE.Mesh(new THREE.PlaneGeometry(60, 120), new THREE.MeshStandardMaterial({ color: 0x111111, roughness: 0.25, metalness: 0.6 }));
+piso.rotation.x = -Math.PI / 2; scene.add(piso);
+const teto = new THREE.Mesh(new THREE.PlaneGeometry(60, 120), new THREE.MeshStandardMaterial({ color: 0x0b0b0b, roughness: 0.9 }));
+teto.rotation.x = Math.PI / 2; teto.position.y = 7; scene.add(teto);
+const fundo = new THREE.Mesh(new THREE.PlaneGeometry(40, 14), new THREE.MeshStandardMaterial({ color: 0x141414, roughness: 0.8 }));
+fundo.position.set(0, 7, -46); scene.add(fundo);
+const lred = new THREE.MeshStandardMaterial({ color: RED, emissive: RED, emissiveIntensity: 3.2 });
+const loff = new THREE.MeshStandardMaterial({ color: OFF, emissive: OFF, emissiveIntensity: 0.9 });
+for (let i = 0; i < 9; i++) {           // colunas dos dois lados, indo para o fundo
+  const z = -4 - i * 5;
+  for (const s of [-1, 1]) {
+    const col = new THREE.Mesh(new THREE.BoxGeometry(0.9, 7, 0.9), new THREE.MeshStandardMaterial({ color: 0x161616, roughness: 0.6 }));
+    col.position.set(s * 4.2, 3.5, z); scene.add(col);
+    const fita = new THREE.Mesh(new THREE.BoxGeometry(0.08, 6.2, 0.08), lred); fita.position.set(s * 3.72, 3.5, z + 0.46); scene.add(fita);
+    const pl = new THREE.PointLight(RED, 6, 9, 2); pl.position.set(s * 3.4, 3.2, z + 0.8); scene.add(pl);
+  }
+}
+const faixa = new THREE.Mesh(new THREE.BoxGeometry(6, 0.06, 0.06), loff); faixa.position.set(0, 6.6, -44); scene.add(faixa);
+
+scene.add(new THREE.AmbientLight(0xffffff, 0.08));
+// poeira de luz
+const n = 400, g = new THREE.BufferGeometry(), p = new Float32Array(n * 3);
+for (let i = 0; i < n; i++) { p[i*3] = (Math.random() - .5) * 8; p[i*3+1] = Math.random() * 6.5; p[i*3+2] = -Math.random() * 40; }
+g.setAttribute('position', new THREE.BufferAttribute(p, 3));
+const pts = new THREE.Points(g, new THREE.PointsMaterial({ color: 0xffb0a0, size: 0.035, transparent: true, opacity: 0.55 })); scene.add(pts);
+window.quadro = (t) => {   // câmera na altura do olho, avançando devagar
+  cam.position.set(Math.sin(t * 0.35) * 0.18, 2.55, 6 - t * 0.22);
+  cam.lookAt(0, 2.35, -40);
+  pts.position.y = Math.sin(t * 0.5) * 0.08; pts.rotation.y = t * 0.01;
+  comp.render();
+};
+window.pronto = true;
+</script></body></html>

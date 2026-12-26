@@ -1,0 +1,30 @@
+# Vídeos e fotos ficam FORA do Git: são pesados e têm rosto de cliente, quadro de preços e fotos do time.
+# A cópia desses arquivos fica no Google Drive (1-Brutos, 2-Editados, 3-Artes).
+brutos/
+editados/
+videos/
+fotos-henrique/
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.wav
+*.m4a
+
+# Modelos baixados (link para baixar em ferramentas/editor-reels/LEIA-ME.md)
+ferramentas/editor-reels/modelos/**/*.onnx
+ferramentas/editor-reels/modelos/**/*.tflite
+
+# Nunca subir chaves e senhas
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json
+
+# Arquivos gerados
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
